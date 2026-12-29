@@ -19,7 +19,7 @@ NUMA node0 CPU(s):                       0-3
 
 
 2. Настройка SSH-доступа
-
+```
 serge@otus1:~$ eval "$(ssh-agent -s)"
 Agent pid 4592
 serge@otus1:~$ echo $SSH_AUTH_SOCK
@@ -30,9 +30,10 @@ serge@otus1:~$ ssh-add deploy-bot
 Identity added: deploy-bot (serge@otus1)
 serge@otus1:~$ ssh-add -l
 256 SHA256:Ryjo8cehk08Bk/Xu7jyukyFCmvzUbDHR+BfGeWzpo5U serge@otus1 (ED25519)
-
+```
 
 3. Установка PostgreSQL
+```
 sudo apt install -y postgresql
 root@otus1:/home/serge# su - postgres
 postgres@otus1:~$ psql
@@ -41,7 +42,7 @@ Type "help" for help.
 
 postgres=# \c
 You are now connected to database "postgres" as user "postgres".
-
+```
 4. Подключение к PostgreSQL
 
 подключился по SSH с ноутбука, открыл 2 сессии и в каждой запустил psql от имени postgres:
